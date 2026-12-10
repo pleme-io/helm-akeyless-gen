@@ -30,6 +30,7 @@ config:
   jwt_ttl: 0
   mfa_type: ''
   name: ''
+  owner: ''
   product_type: []
 resources:
   requests:

@@ -25,6 +25,8 @@ data:
   enable-mtls: {{ .Values.config.enable_mtls | quote }}
   host: {{ .Values.config.host | quote }}
   key: {{ .Values.config.key | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
   max-versions: {{ .Values.config.max_versions | quote }}
   mongodb-atlas: {{ .Values.config.mongodb_atlas | quote }}
   mongodb-atlas-api-public-key: {{ .Values.config.mongodb_atlas_api_public_key | quote }}
@@ -38,6 +40,7 @@ data:
   oracle-wallet-sso-file-data: {{ .Values.config.oracle_wallet_sso_file_data | quote }}
   parent-target-name: {{ .Values.config.parent_target_name | quote }}
   port: {{ .Values.config.port | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
   skip-server-name-validation: {{ .Values.config.skip_server_name_validation | quote }}
   snowflake-account: {{ .Values.config.snowflake_account | quote }}
   snowflake-api-private-key: {{ .Values.config.snowflake_api_private_key | quote }}

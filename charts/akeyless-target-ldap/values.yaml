@@ -22,8 +22,11 @@ config:
   key: ''
   ldap_ca_cert: ''
   ldap_url: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
+  rotate_on_unlock: ''
   server_type: ''
   token_expiration: ''
 secrets:

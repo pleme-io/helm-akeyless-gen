@@ -22,10 +22,13 @@ config:
   delete_protection: false
   description: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   resource_group_name: ''
   resource_name: ''
+  rotate_on_unlock: ''
   subscription_id: ''
   tenant_id: ''
   use_gw_cloud_identity: false

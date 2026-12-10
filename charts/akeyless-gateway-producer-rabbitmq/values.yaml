@@ -18,6 +18,8 @@ service:
 config:
   ara_enabled: false
   delete_protection: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   input_rule: []
   item_custom_fields: {}
   name: ''
@@ -32,7 +34,7 @@ config:
   rabbitmq_user_tags: ''
   rabbitmq_user_vhost: ''
   rabbitmq_user_write_permission: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   use_capital_letters: ''

@@ -19,6 +19,8 @@ config:
   ara_enabled: false
   custom_username_template: ''
   delete_protection: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   hana_dbname: ''
   hanadb_create_statements: ''
   hanadb_host: ''
@@ -32,7 +34,7 @@ config:
   output_rule: []
   password_length: ''
   producer_encryption_key_name: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   use_capital_letters: ''

@@ -22,10 +22,13 @@ config:
   domain: ''
   hostname: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   parent_target_name: ''
   port: ''
+  rotate_on_unlock: ''
   use_tls: false
 secrets:
   certificate: ''

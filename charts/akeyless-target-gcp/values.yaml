@@ -19,8 +19,11 @@ config:
   delete_protection: false
   description: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
+  rotate_on_unlock: ''
   use_gw_cloud_identity: false
 secrets:
   gcp_key: ''

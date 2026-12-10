@@ -23,8 +23,11 @@ config:
   imap_port: ''
   imap_username: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
+  rotate_on_unlock: ''
   timeout: ''
 secrets:
   api_key: ''

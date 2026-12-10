@@ -21,5 +21,6 @@ data:
   jwt-ttl: {{ .Values.config.jwt_ttl | quote }}
   mfa-type: {{ .Values.config.mfa_type | quote }}
   name: {{ .Values.config.name | quote }}
+  owner: {{ .Values.config.owner | quote }}
   product-type: {{ .Values.config.product_type | toJson | quote }}
 {{- end }}

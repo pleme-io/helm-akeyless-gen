@@ -22,8 +22,11 @@ config:
   k8s_cluster_endpoint: ''
   k8s_cluster_name: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
+  rotate_on_unlock: ''
   use_gw_service_account: false
 secrets:
   k8s_client_certificate: ''

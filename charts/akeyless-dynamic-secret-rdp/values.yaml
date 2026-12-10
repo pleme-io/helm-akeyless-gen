@@ -19,9 +19,12 @@ config:
   ProviderType: ''
   allow_user_extend_session: 0
   ara_enabled: false
+  block_parent_target_access: ''
   custom_username_template: ''
   delete_protection: false
   description: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   fixed_user_claim_keyname: ''
   fixed_user_only: ''
   host_provider: ''
@@ -37,7 +40,7 @@ config:
   rdp_user_groups: ''
   secure_access_delay: 0
   secure_access_rd_gateway_server: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target: []
   target_name: ''

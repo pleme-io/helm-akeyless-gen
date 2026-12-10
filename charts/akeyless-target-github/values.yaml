@@ -21,8 +21,11 @@ config:
   github_app_id: 0
   github_base_url: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
+  rotate_on_unlock: ''
 secrets:
   github_app_private_key: ''
 resources:

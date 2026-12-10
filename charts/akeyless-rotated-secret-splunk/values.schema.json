@@ -36,6 +36,14 @@
           "description": "Description of the object",
           "type": "string"
         },
+        "enable_agentic_runtime_authority": {
+          "description": "EnableAra is the documented spelling of AraEnabled. Both set the same\nfield; --ara-enabled shipped first and stays as an undocumented alias\nso existing scripts and the Terraform provider keep working.",
+          "type": "boolean"
+        },
+        "enable_ai_quorum": {
+          "description": "Turns on AI Quorum checks for this item.",
+          "type": "boolean"
+        },
         "expiration_date": {
           "description": "Token expiration date in YYYY-MM-DD format (required for rotator-type=token when manual rotation is selected and no existing token is provided). Time will be set to 00:00 UTC.",
           "type": "string"
@@ -59,6 +67,14 @@
           "description": "Encryption key name for the secret value",
           "type": "string"
         },
+        "lock_on_read": {
+          "description": "Lock this secret after each successful value read",
+          "type": "string"
+        },
+        "lock_ttl": {
+          "description": "Lock TTL in minutes",
+          "type": "string"
+        },
         "max_versions": {
           "description": "Maximum number of versions",
           "type": "string"
@@ -77,6 +93,10 @@
         },
         "password_length": {
           "description": "Length of the password to be generated",
+          "type": "string"
+        },
+        "rotate_on_unlock": {
+          "description": "Rotate this secret after it is unlocked",
           "type": "string"
         },
         "rotated_username": {
@@ -104,8 +124,8 @@
           "type": "string"
         },
         "skip_dry_run": {
-          "description": "If set, dry-run will be skipped",
-          "type": "string"
+          "description": "If set, dry-run will be skipped [true/false]",
+          "type": "boolean"
         },
         "splunk_token": {
           "description": "Current Splunk authentication token to store (relevant only for rotator-type=token). If not provided, a new token will be created in Splunk.",

@@ -7,6 +7,7 @@ metadata:
   labels:
     {{- include "akeyless-usc.labels" . | nindent 4 }}
 data:
+  aws-account-id: {{ .Values.config.aws_account_id | quote }}
   binary-value: {{ .Values.config.binary_value | quote }}
   description: {{ .Values.config.description | quote }}
   gcp-project-id: {{ .Values.config.gcp_project_id | quote }}

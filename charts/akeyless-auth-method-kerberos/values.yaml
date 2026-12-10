@@ -38,6 +38,7 @@ config:
   ldap_ca_cert: ''
   ldap_url: ''
   name: ''
+  owner: ''
   product_type: []
   subclaims_delimiters: []
   unique_identifier: ''

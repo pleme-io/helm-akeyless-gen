@@ -20,9 +20,12 @@ config:
   description: ''
   host: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   port: ''
+  rotate_on_unlock: ''
   ssh_username: ''
 secrets:
   private_key: ''

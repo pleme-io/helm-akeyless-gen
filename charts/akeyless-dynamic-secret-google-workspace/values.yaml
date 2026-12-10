@@ -21,6 +21,8 @@ config:
   ara_enabled: false
   delete_protection: false
   description: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   fixed_user_claim_keyname: ''
   gcp_key: ''
   group_email: ''
@@ -33,7 +35,7 @@ config:
   role_name: ''
   role_scope: ''
   secure_access_delay: 0
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   user_ttl: ''

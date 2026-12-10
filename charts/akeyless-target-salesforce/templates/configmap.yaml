@@ -16,7 +16,10 @@ data:
   description: {{ .Values.config.description | quote }}
   email: {{ .Values.config.email | quote }}
   key: {{ .Values.config.key | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
   max-versions: {{ .Values.config.max_versions | quote }}
   name: {{ .Values.config.name | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
   tenant-url: {{ .Values.config.tenant_url | quote }}
 {{- end }}

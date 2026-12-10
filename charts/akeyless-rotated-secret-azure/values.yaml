@@ -23,6 +23,8 @@ config:
   auto_rotate: ''
   delete_protection: false
   description: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   explicitly_set_sa: ''
   grace_rotation: ''
   grace_rotation_hour: 0
@@ -31,6 +33,8 @@ config:
   input_rule: []
   key: ''
   lock_during_sra_session: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   output_rule: []
@@ -38,11 +42,12 @@ config:
   resource_group_name: ''
   resource_name: ''
   rotate_after_disconnect: ''
+  rotate_on_unlock: ''
   rotation_event_in: []
   rotation_hour: 0
   rotation_interval: ''
   rotator_type: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   storage_account_key_name: ''
   tags: []
   target_name: ''

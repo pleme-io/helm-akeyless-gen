@@ -39,6 +39,7 @@ config:
   jwks_uri: ''
   jwt_ttl: 0
   name: ''
+  owner: ''
   product_type: []
   unique_identifier: ''
 resources:

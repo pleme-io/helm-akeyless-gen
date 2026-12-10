@@ -22,6 +22,8 @@ config:
   bind_dn_password: ''
   custom_username_template: ''
   delete_protection: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   external_username: ''
   fixed_user_claim_keyname: ''
   group_dn: ''
@@ -36,7 +38,7 @@ config:
   producer_encryption_key_name: ''
   secure_access_delay: 0
   secure_access_rd_gateway_server: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target: []
   target_name: ''

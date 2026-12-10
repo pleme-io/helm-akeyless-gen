@@ -19,6 +19,8 @@ config:
   ara_enabled: false
   delete_protection: false
   description: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   gitlab_access_type: ''
   gitlab_role: ''
   gitlab_token_scopes: ''
@@ -29,7 +31,7 @@ config:
   item_custom_fields: {}
   name: ''
   output_rule: []
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   ttl: ''

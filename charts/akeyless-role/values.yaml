@@ -17,6 +17,7 @@ service:
     protocol: TCP
 config:
   analytics_access: ''
+  approve_access_request: ''
   ara_reports_access: ''
   audit_access: ''
   comment: ''
@@ -30,6 +31,7 @@ config:
   name: ''
   reverse_rbac_access: ''
   sra_reports_access: ''
+  unlock_secrets: ''
   usage_reports_access: ''
 resources:
   requests:

@@ -10,7 +10,11 @@ data:
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
   hosts: {{ .Values.config.hosts | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
+  max-versions: {{ .Values.config.max_versions | quote }}
   name: {{ .Values.config.name | quote }}
   parent-target-name: {{ .Values.config.parent_target_name | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
   type: {{ .Values.config.type | quote }}
 {{- end }}

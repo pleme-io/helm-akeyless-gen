@@ -21,12 +21,14 @@ config:
   description: ''
   dockerhub_token_scopes: ''
   dockerhub_username: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   input_rule: []
   item_custom_fields: {}
   name: ''
   output_rule: []
   producer_encryption_key_name: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   user_ttl: ''

@@ -16,6 +16,7 @@ service:
     targetPort: http
     protocol: TCP
 config:
+  aws_account_id: ''
   binary_value: false
   description: ''
   gcp_project_id: ''

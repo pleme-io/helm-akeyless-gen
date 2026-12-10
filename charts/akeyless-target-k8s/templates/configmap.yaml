@@ -13,7 +13,10 @@ data:
   k8s-cluster-endpoint: {{ .Values.config.k8s_cluster_endpoint | quote }}
   k8s-cluster-name: {{ .Values.config.k8s_cluster_name | quote }}
   key: {{ .Values.config.key | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
   max-versions: {{ .Values.config.max_versions | quote }}
   name: {{ .Values.config.name | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
   use-gw-service-account: {{ .Values.config.use_gw_service_account | quote }}
 {{- end }}

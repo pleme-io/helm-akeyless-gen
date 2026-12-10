@@ -19,10 +19,13 @@ config:
   delete_protection: false
   description: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   mtls_cert_data_base64: ''
   mtls_key_data_base64: ''
   name: ''
+  rotate_on_unlock: ''
   timeout: ''
 secrets:
   api_key: ''

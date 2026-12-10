@@ -23,9 +23,12 @@ config:
   delete_protection: false
   description: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   profile_id: ''
+  rotate_on_unlock: ''
   timeout: ''
 resources:
   requests:

@@ -19,16 +19,23 @@ config:
   acme_challenge: ''
   delete_protection: false
   description: ''
+  dns_propagation_wait: ''
+  dns_resolvers: []
+  dns_skip_precheck: false
   dns_target_creds: ''
+  dns_timeout: ''
   dns_zone: ''
   email: ''
   gcp_project: ''
   hosted_zone: ''
   key: ''
   lets_encrypt_url: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   resource_group: ''
+  rotate_on_unlock: ''
   timeout: ''
 resources:
   requests:

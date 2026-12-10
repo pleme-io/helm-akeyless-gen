@@ -15,6 +15,8 @@ data:
   azure-tenant-id: {{ .Values.config.azure_tenant_id | quote }}
   custom-username-template: {{ .Values.config.custom_username_template | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   fixed-user-claim-keyname: {{ .Values.config.fixed_user_claim_keyname | quote }}
   fixed-user-only: {{ .Values.config.fixed_user_only | quote }}
   input-rule: {{ .Values.config.input_rule | toJson | quote }}

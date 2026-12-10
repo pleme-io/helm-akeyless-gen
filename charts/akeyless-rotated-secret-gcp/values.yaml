@@ -21,6 +21,8 @@ config:
   auto_rotate: ''
   delete_protection: false
   description: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   gcp_key: ''
   gcp_service_account_email: ''
   gcp_service_account_key_id: ''
@@ -30,15 +32,18 @@ config:
   grace_rotation_timing: ''
   input_rule: []
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   output_rule: []
   password_length: ''
+  rotate_on_unlock: ''
   rotation_event_in: []
   rotation_hour: 0
   rotation_interval: ''
   rotator_type: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   use_capital_letters: ''

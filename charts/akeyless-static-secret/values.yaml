@@ -21,10 +21,14 @@ config:
   ara_enabled: false
   delete_protection: false
   description: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   format: ''
   host_provider: ''
   input_rule: []
   lock_during_sra_session: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   output_rule: []

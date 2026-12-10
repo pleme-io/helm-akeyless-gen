@@ -8,6 +8,7 @@ metadata:
     {{- include "akeyless-role.labels" . | nindent 4 }}
 data:
   analytics-access: {{ .Values.config.analytics_access | quote }}
+  approve-access-request: {{ .Values.config.approve_access_request | quote }}
   ara-reports-access: {{ .Values.config.ara_reports_access | quote }}
   audit-access: {{ .Values.config.audit_access | quote }}
   comment: {{ .Values.config.comment | quote }}
@@ -21,5 +22,6 @@ data:
   name: {{ .Values.config.name | quote }}
   reverse-rbac-access: {{ .Values.config.reverse_rbac_access | quote }}
   sra-reports-access: {{ .Values.config.sra_reports_access | quote }}
+  unlock-secrets: {{ .Values.config.unlock_secrets | quote }}
   usage-reports-access: {{ .Values.config.usage_reports_access | quote }}
 {{- end }}

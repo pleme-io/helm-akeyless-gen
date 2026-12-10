@@ -23,6 +23,14 @@
           "description": "Description of the object",
           "type": "string"
         },
+        "enable_agentic_runtime_authority": {
+          "description": "EnableAra is the documented spelling of AraEnabled; --ara-enabled\nshipped first and stays as an undocumented alias.",
+          "type": "boolean"
+        },
+        "enable_ai_quorum": {
+          "description": "Turns on AI Quorum checks for this item.",
+          "type": "boolean"
+        },
         "input_rule": {
           "description": "Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)\nMirrors commands.AgenticRulesParams — kept separate because ResourceDS\ncannot embed it (different package, different struct layout).",
           "items": {
@@ -127,8 +135,8 @@
           "type": "string"
         },
         "skip_dry_run": {
-          "description": "If set, dry-run will be skipped",
-          "type": "string"
+          "description": "If set, dry-run will be skipped [true/false]",
+          "type": "boolean"
         },
         "tags": {
           "description": "Tags for the producer",

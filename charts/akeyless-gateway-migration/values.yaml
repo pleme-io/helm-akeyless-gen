@@ -79,6 +79,7 @@ config:
   password_length: ''
   port_ranges: ''
   protection_key: ''
+  schedule_sync: ''
   si_auto_rotate: ''
   si_rotation_hour: 0
   si_rotation_interval: 0

@@ -104,6 +104,10 @@
           "description": "Enable ACME protocol",
           "type": "boolean"
         },
+        "enable_scep": {
+          "description": "If set, the cert issuer will support the scep protocol",
+          "type": "boolean"
+        },
         "expiration_event_in": {
           "description": "How many days before the expiration of the certificate would you like to be notified.",
           "items": {
@@ -170,6 +174,14 @@
           "description": "Province for issued certificate",
           "type": "string"
         },
+        "scep_challenge_type": {
+          "description": "SCEP challenge type. Only static is supported in this stage",
+          "type": "string"
+        },
+        "scep_password": {
+          "description": "SCEP static challenge password. Request-only; never returned by Describe",
+          "type": "string"
+        },
         "scheduled_renew": {
           "description": "Number of days before expiration to renew certificates",
           "type": "integer"
@@ -181,6 +193,10 @@
         "signer_key_name": {
           "description": "Key to sign certificates with",
           "type": "string"
+        },
+        "split_certificate_chain": {
+          "description": "If set, separates the leaf certificate from the certificate chain.",
+          "type": "boolean"
         },
         "street_address": {
           "description": "Street address for issued certificate",

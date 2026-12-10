@@ -12,6 +12,8 @@ data:
   custom-username-template: {{ .Values.config.custom_username_template | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   fixed-user-claim-keyname: {{ .Values.config.fixed_user_claim_keyname | quote }}
   gcp-cred-type: {{ .Values.config.gcp_cred_type | quote }}
   gcp-key: {{ .Values.config.gcp_key | quote }}

@@ -22,6 +22,8 @@ config:
   delete_protection: false
   description: ''
   enable_admin_rotation: false
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   input_rule: []
   item_custom_fields: {}
   name: ''
@@ -30,7 +32,7 @@ config:
   producer_encryption_key_name: ''
   revoke_sync_url: ''
   rotate_sync_url: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   timeout_sec: 0
   user_ttl: ''

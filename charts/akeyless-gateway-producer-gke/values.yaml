@@ -18,6 +18,8 @@ service:
 config:
   ara_enabled: false
   delete_protection: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   gke_account_key: ''
   gke_cluster_cert: ''
   gke_cluster_endpoint: ''
@@ -29,9 +31,10 @@ config:
   output_rule: []
   producer_encryption_key_name: ''
   secure_access_allow_port_forwading: false
+  secure_access_allow_port_forwarding: false
   secure_access_cluster_endpoint: ''
   secure_access_delay: 0
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   user_ttl: ''

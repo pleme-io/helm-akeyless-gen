@@ -32,6 +32,7 @@ config:
   gw_bound_ips: []
   jwt_ttl: 0
   name: ''
+  owner: ''
   product_type: []
   public_key: ''
 resources:

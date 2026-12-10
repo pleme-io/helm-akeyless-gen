@@ -25,11 +25,14 @@ config:
   delete_protection: false
   description: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   model: ''
   name: ''
   openai_url: ''
   organization_id: ''
+  rotate_on_unlock: ''
 resources:
   requests:
     cpu: 50m

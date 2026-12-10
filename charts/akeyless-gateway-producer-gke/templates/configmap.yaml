@@ -9,6 +9,8 @@ metadata:
 data:
   ara-enabled: {{ .Values.config.ara_enabled | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   gke-account-key: {{ .Values.config.gke_account_key | quote }}
   gke-cluster-cert: {{ .Values.config.gke_cluster_cert | quote }}
   gke-cluster-endpoint: {{ .Values.config.gke_cluster_endpoint | quote }}
@@ -20,6 +22,7 @@ data:
   output-rule: {{ .Values.config.output_rule | toJson | quote }}
   producer-encryption-key-name: {{ .Values.config.producer_encryption_key_name | quote }}
   secure-access-allow-port-forwading: {{ .Values.config.secure_access_allow_port_forwading | quote }}
+  secure-access-allow-port-forwarding: {{ .Values.config.secure_access_allow_port_forwarding | quote }}
   secure-access-cluster-endpoint: {{ .Values.config.secure_access_cluster_endpoint | quote }}
   secure-access-delay: {{ .Values.config.secure_access_delay | quote }}
   skip-dry-run: {{ .Values.config.skip_dry_run | quote }}

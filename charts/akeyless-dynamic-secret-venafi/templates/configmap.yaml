@@ -15,6 +15,8 @@ data:
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
   enable-admin-rotation: {{ .Values.config.enable_admin_rotation | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   input-rule: {{ .Values.config.input_rule | toJson | quote }}
   item-custom-fields: {{ .Values.config.item_custom_fields | toJson | quote }}
   name: {{ .Values.config.name | quote }}

@@ -25,5 +25,6 @@ data:
   gw-bound-ips: {{ .Values.config.gw_bound_ips | toJson | quote }}
   jwt-ttl: {{ .Values.config.jwt_ttl | quote }}
   name: {{ .Values.config.name | quote }}
+  owner: {{ .Values.config.owner | quote }}
   product-type: {{ .Values.config.product_type | toJson | quote }}
 {{- end }}

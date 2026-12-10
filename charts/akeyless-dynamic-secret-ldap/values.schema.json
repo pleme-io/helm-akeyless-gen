@@ -34,6 +34,14 @@
           "description": "Description of the object",
           "type": "string"
         },
+        "enable_agentic_runtime_authority": {
+          "description": "EnableAra is the documented spelling of AraEnabled; --ara-enabled\nshipped first and stays as an undocumented alias.",
+          "type": "boolean"
+        },
+        "enable_ai_quorum": {
+          "description": "Turns on AI Quorum checks for this item.",
+          "type": "boolean"
+        },
         "external_username": {
           "default": "false",
           "description": "External username for fixed mode",
@@ -103,8 +111,8 @@
           "type": "string"
         },
         "skip_dry_run": {
-          "description": "If set, dry-run will be skipped",
-          "type": "string"
+          "description": "If set, dry-run will be skipped [true/false]",
+          "type": "boolean"
         },
         "tags": {
           "description": "Tags for the producer",

@@ -16,9 +16,12 @@ data:
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
   key: {{ .Values.config.key | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
   max-versions: {{ .Values.config.max_versions | quote }}
   model: {{ .Values.config.model | quote }}
   name: {{ .Values.config.name | quote }}
   openai-url: {{ .Values.config.openai_url | quote }}
   organization-id: {{ .Values.config.organization_id | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
 {{- end }}

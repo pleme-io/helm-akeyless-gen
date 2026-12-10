@@ -20,6 +20,8 @@ config:
   ara_enabled: false
   custom_username_template: ''
   delete_protection: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   host: ''
   input_rule: []
   item_custom_fields: {}
@@ -28,7 +30,7 @@ config:
   password_length: ''
   port: ''
   producer_encryption_key_name: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   ssl: false
   ssl_certificate: ''
   tags: []

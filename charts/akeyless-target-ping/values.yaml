@@ -21,10 +21,13 @@ config:
   delete_protection: false
   description: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   ping_url: ''
   privileged_user: ''
+  rotate_on_unlock: ''
 resources:
   requests:
     cpu: 50m

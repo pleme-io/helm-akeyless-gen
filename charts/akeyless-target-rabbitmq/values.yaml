@@ -19,10 +19,13 @@ config:
   delete_protection: false
   description: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   rabbitmq_server_uri: ''
   rabbitmq_server_user: ''
+  rotate_on_unlock: ''
 secrets:
   rabbitmq_server_password: ''
 resources:

@@ -30,6 +30,7 @@ data:
   destination-path: {{ .Values.config.destination_path | quote }}
   disable-wildcards: {{ .Values.config.disable_wildcards | quote }}
   enable-acme: {{ .Values.config.enable_acme | quote }}
+  enable-scep: {{ .Values.config.enable_scep | quote }}
   expiration-event-in: {{ .Values.config.expiration_event_in | toJson | quote }}
   gw-cluster-url: {{ .Values.config.gw_cluster_url | quote }}
   is-ca: {{ .Values.config.is_ca | quote }}
@@ -45,9 +46,12 @@ data:
   postal-code: {{ .Values.config.postal_code | quote }}
   protect-certificates: {{ .Values.config.protect_certificates | quote }}
   province: {{ .Values.config.province | quote }}
+  scep-challenge-type: {{ .Values.config.scep_challenge_type | quote }}
+  scep-password: {{ .Values.config.scep_password | quote }}
   scheduled-renew: {{ .Values.config.scheduled_renew | quote }}
   server-flag: {{ .Values.config.server_flag | quote }}
   signer-key-name: {{ .Values.config.signer_key_name | quote }}
+  split-certificate-chain: {{ .Values.config.split_certificate_chain | quote }}
   street-address: {{ .Values.config.street_address | quote }}
   tag: {{ .Values.config.tag | toJson | quote }}
   ttl: {{ .Values.config.ttl | quote }}

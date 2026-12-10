@@ -25,12 +25,18 @@ config:
   description: ''
   expiration_event_in: []
   force_sub_claims: false
+  gateway_url: ''
   gw_bound_ips: []
   idp_metadata_url: ''
   idp_metadata_xml_data: ''
   jwt_ttl: 0
   name: ''
+  owner: ''
   product_type: []
+  scim_bearer_access_id: ''
+  scim_enabled: ''
+  scim_endpoint: ''
+  scim_gateway_url: ''
   subclaims_delimiters: []
   unique_identifier: ''
   use_dedicated_saml_urls: false

@@ -11,7 +11,10 @@ data:
   description: {{ .Values.config.description | quote }}
   hashi-url: {{ .Values.config.hashi_url | quote }}
   key: {{ .Values.config.key | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
   max-versions: {{ .Values.config.max_versions | quote }}
   name: {{ .Values.config.name | quote }}
   namespace: {{ .Values.config.namespace | toJson | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
 {{- end }}

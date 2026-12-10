@@ -13,6 +13,8 @@ data:
   bind-dn-password: {{ .Values.config.bind_dn_password | quote }}
   custom-username-template: {{ .Values.config.custom_username_template | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   external-username: {{ .Values.config.external_username | quote }}
   fixed-user-claim-keyname: {{ .Values.config.fixed_user_claim_keyname | quote }}
   group-dn: {{ .Values.config.group_dn | quote }}

@@ -70,6 +70,7 @@ data:
   password-length: {{ .Values.config.password_length | quote }}
   port-ranges: {{ .Values.config.port_ranges | quote }}
   protection-key: {{ .Values.config.protection_key | quote }}
+  schedule-sync: {{ .Values.config.schedule_sync | quote }}
   si-auto-rotate: {{ .Values.config.si_auto_rotate | quote }}
   si-rotation-hour: {{ .Values.config.si_rotation_hour | quote }}
   si-rotation-interval: {{ .Values.config.si_rotation_interval | quote }}

@@ -20,10 +20,13 @@ config:
   description: ''
   generate_external_id: false
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   region: ''
   role_arn: ''
+  rotate_on_unlock: ''
   use_gw_cloud_identity: false
 secrets:
   access_key: ''

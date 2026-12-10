@@ -10,6 +10,8 @@ data:
   ara-enabled: {{ .Values.config.ara_enabled | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   gitlab-access-type: {{ .Values.config.gitlab_access_type | quote }}
   gitlab-role: {{ .Values.config.gitlab_role | quote }}
   gitlab-token-scopes: {{ .Values.config.gitlab_token_scopes | quote }}

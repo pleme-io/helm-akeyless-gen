@@ -26,6 +26,14 @@
           "description": "Protection from accidental deletion of this object [true/false]",
           "type": "string"
         },
+        "enable_agentic_runtime_authority": {
+          "description": "EnableAra is the documented spelling of AraEnabled; --ara-enabled\nshipped first and stays as an undocumented alias.",
+          "type": "boolean"
+        },
+        "enable_ai_quorum": {
+          "description": "Turns on AI Quorum checks for this item.",
+          "type": "boolean"
+        },
         "fixed_user_claim_keyname": {
           "default": "ext_email",
           "description": "For externally provided users, denotes the key-name of IdP claim to extract the username from (Relevant only when --access-type=external)",
@@ -102,8 +110,8 @@
           "type": "string"
         },
         "skip_dry_run": {
-          "description": "If set, dry-run will be skipped",
-          "type": "string"
+          "description": "If set, dry-run will be skipped [true/false]",
+          "type": "boolean"
         },
         "tags": {
           "description": "Add tags attached to this object",

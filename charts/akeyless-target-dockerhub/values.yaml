@@ -20,8 +20,11 @@ config:
   description: ''
   dockerhub_username: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
+  rotate_on_unlock: ''
 secrets:
   dockerhub_password: ''
 resources:

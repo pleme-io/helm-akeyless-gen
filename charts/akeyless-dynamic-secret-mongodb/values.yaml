@@ -20,6 +20,8 @@ config:
   custom_username_template: ''
   delete_protection: false
   description: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   input_rule: []
   item_custom_fields: {}
   mongodb_atlas_api_public_key: ''
@@ -38,7 +40,7 @@ config:
   password_length: ''
   producer_encryption_key_name: ''
   secure_access_delay: 0
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   use_capital_letters: ''

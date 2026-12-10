@@ -11,6 +11,8 @@ data:
   custom-username-template: {{ .Values.config.custom_username_template | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   hana-dbname: {{ .Values.config.hana_dbname | quote }}
   hanadb-create-statements: {{ .Values.config.hanadb_create_statements | quote }}
   hanadb-host: {{ .Values.config.hanadb_host | quote }}

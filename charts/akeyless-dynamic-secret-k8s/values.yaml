@@ -20,6 +20,8 @@ config:
   custom_username_template: ''
   delete_protection: false
   description: ''
+  enable_agentic_runtime_authority: false
+  enable_ai_quorum: false
   input_rule: []
   item_custom_fields: {}
   k8s_allowed_namespaces: ''
@@ -36,10 +38,11 @@ config:
   output_rule: []
   producer_encryption_key_name: ''
   secure_access_allow_port_forwading: false
+  secure_access_allow_port_forwarding: false
   secure_access_cluster_endpoint: ''
   secure_access_dashboard_url: ''
   secure_access_delay: 0
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   use_gw_service_account: false

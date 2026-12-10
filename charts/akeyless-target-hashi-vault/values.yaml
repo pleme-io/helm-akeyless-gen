@@ -20,9 +20,12 @@ config:
   description: ''
   hashi_url: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
   namespace: []
+  rotate_on_unlock: ''
 secrets:
   vault_token: ''
 resources:

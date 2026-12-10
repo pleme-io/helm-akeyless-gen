@@ -22,8 +22,11 @@ config:
   gke_cluster_name: ''
   gke_service_account_email: ''
   key: ''
+  lock_on_read: ''
+  lock_ttl: ''
   max_versions: ''
   name: ''
+  rotate_on_unlock: ''
   use_gw_cloud_identity: false
 secrets:
   gke_account_key: ''

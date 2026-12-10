@@ -18,13 +18,19 @@ data:
   description: {{ .Values.config.description | quote }}
   expiration-event-in: {{ .Values.config.expiration_event_in | toJson | quote }}
   force-sub-claims: {{ .Values.config.force_sub_claims | quote }}
+  gateway-url: {{ .Values.config.gateway_url | quote }}
   gw-bound-ips: {{ .Values.config.gw_bound_ips | toJson | quote }}
   issuer: {{ .Values.config.issuer | quote }}
   jwt-ttl: {{ .Values.config.jwt_ttl | quote }}
   name: {{ .Values.config.name | quote }}
+  owner: {{ .Values.config.owner | quote }}
   product-type: {{ .Values.config.product_type | toJson | quote }}
   required-scopes: {{ .Values.config.required_scopes | toJson | quote }}
   required-scopes-prefix: {{ .Values.config.required_scopes_prefix | quote }}
+  scim-bearer-access-id: {{ .Values.config.scim_bearer_access_id | quote }}
+  scim-enabled: {{ .Values.config.scim_enabled | quote }}
+  scim-endpoint: {{ .Values.config.scim_endpoint | quote }}
+  scim-gateway-url: {{ .Values.config.scim_gateway_url | quote }}
   subclaims-delimiters: {{ .Values.config.subclaims_delimiters | toJson | quote }}
   unique-identifier: {{ .Values.config.unique_identifier | quote }}
 {{- end }}

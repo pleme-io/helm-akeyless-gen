@@ -32,6 +32,14 @@
           "description": "Description of the object",
           "type": "string"
         },
+        "enable_agentic_runtime_authority": {
+          "description": "EnableAra is the documented spelling of AraEnabled. Both set the same\nfield; --ara-enabled shipped first and stays as an undocumented alias\nso existing scripts and the Terraform provider keep working.",
+          "type": "boolean"
+        },
+        "enable_ai_quorum": {
+          "description": "Turns on AI Quorum checks for this item.",
+          "type": "boolean"
+        },
         "gcp_key": {
           "description": "Base64-encoded service account private key text",
           "type": "string"
@@ -71,6 +79,14 @@
           "description": "Encryption key name for the secret value",
           "type": "string"
         },
+        "lock_on_read": {
+          "description": "Lock this secret after each successful value read",
+          "type": "string"
+        },
+        "lock_ttl": {
+          "description": "Lock TTL in minutes",
+          "type": "string"
+        },
         "max_versions": {
           "description": "Maximum number of versions",
           "type": "string"
@@ -89,6 +105,10 @@
         },
         "password_length": {
           "description": "The length of the password to be generated",
+          "type": "string"
+        },
+        "rotate_on_unlock": {
+          "description": "Rotate this secret after it is unlocked",
           "type": "string"
         },
         "rotation_event_in": {
@@ -112,8 +132,8 @@
           "type": "string"
         },
         "skip_dry_run": {
-          "description": "If set, dry-run will be skipped",
-          "type": "string"
+          "description": "If set, dry-run will be skipped [true/false]",
+          "type": "boolean"
         },
         "tags": {
           "description": "Tags for the rotated secret",

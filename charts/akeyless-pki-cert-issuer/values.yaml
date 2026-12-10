@@ -39,6 +39,7 @@ config:
   destination_path: ''
   disable_wildcards: false
   enable_acme: false
+  enable_scep: false
   expiration_event_in: []
   gw_cluster_url: ''
   is_ca: false
@@ -54,9 +55,12 @@ config:
   postal_code: ''
   protect_certificates: false
   province: ''
+  scep_challenge_type: ''
+  scep_password: ''
   scheduled_renew: 0
   server_flag: false
   signer_key_name: ''
+  split_certificate_chain: false
   street_address: ''
   tag: []
   ttl: ''

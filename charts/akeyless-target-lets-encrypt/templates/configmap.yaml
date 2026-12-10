@@ -10,15 +10,22 @@ data:
   acme-challenge: {{ .Values.config.acme_challenge | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
+  dns-propagation-wait: {{ .Values.config.dns_propagation_wait | quote }}
+  dns-resolvers: {{ .Values.config.dns_resolvers | toJson | quote }}
+  dns-skip-precheck: {{ .Values.config.dns_skip_precheck | quote }}
   dns-target-creds: {{ .Values.config.dns_target_creds | quote }}
+  dns-timeout: {{ .Values.config.dns_timeout | quote }}
   dns-zone: {{ .Values.config.dns_zone | quote }}
   email: {{ .Values.config.email | quote }}
   gcp-project: {{ .Values.config.gcp_project | quote }}
   hosted-zone: {{ .Values.config.hosted_zone | quote }}
   key: {{ .Values.config.key | quote }}
   lets-encrypt-url: {{ .Values.config.lets_encrypt_url | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
   max-versions: {{ .Values.config.max_versions | quote }}
   name: {{ .Values.config.name | quote }}
   resource-group: {{ .Values.config.resource_group | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
   timeout: {{ .Values.config.timeout | quote }}
 {{- end }}

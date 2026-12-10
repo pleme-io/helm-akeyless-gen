@@ -13,8 +13,11 @@ data:
   key: {{ .Values.config.key | quote }}
   ldap-ca-cert: {{ .Values.config.ldap_ca_cert | quote }}
   ldap-url: {{ .Values.config.ldap_url | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
   max-versions: {{ .Values.config.max_versions | quote }}
   name: {{ .Values.config.name | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
   server-type: {{ .Values.config.server_type | quote }}
   token-expiration: {{ .Values.config.token_expiration | quote }}
 {{- end }}

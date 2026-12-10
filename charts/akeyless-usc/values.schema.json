@@ -11,6 +11,10 @@
     },
     "config": {
       "properties": {
+        "aws_account_id": {
+          "description": "The AWS account ID to create the secret in. Required when the connector spans multiple account IDs.",
+          "type": "string"
+        },
         "binary_value": {
           "description": "Use this option if the universal secrets value is a base64 encoded binary",
           "type": "boolean"
@@ -35,7 +39,7 @@
           "type": "string"
         },
         "region": {
-          "description": "Optional, create secret in a specific region (GCP only).\nIf empty, a global secret will be created (provider default).",
+          "description": "AWS Organization scope region or GCP regional secret location.\nGCP creates a global secret when empty.",
           "type": "string"
         },
         "remote_secret_activation_date": {

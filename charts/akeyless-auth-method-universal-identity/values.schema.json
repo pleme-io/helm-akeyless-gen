@@ -39,7 +39,7 @@
         },
         "child_ttl_limit": {
           "default": 43200,
-          "description": "Maximum child token ttl allowed in uid-create-child-token",
+          "description": "Maximum child token ttl allowed in uid-create-child-token.\nA struct tag cannot hold a constant, so dft must stay equal to types.UniversalIdentityDefaultTTLChildLimit",
           "type": "integer"
         },
         "delete_protection": {
@@ -84,6 +84,10 @@
         "name": {
           "description": "Auth Method name",
           "minLength": 1,
+          "type": "string"
+        },
+        "owner": {
+          "description": "Auth Method owner (free text, up to 255 characters). On update, omit to keep the current owner\nand pass an empty value to clear it",
           "type": "string"
         },
         "product_type": {

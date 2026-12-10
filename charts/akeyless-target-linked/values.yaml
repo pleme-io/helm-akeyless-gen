@@ -19,8 +19,12 @@ config:
   delete_protection: false
   description: ''
   hosts: ''
+  lock_on_read: ''
+  lock_ttl: ''
+  max_versions: ''
   name: ''
   parent_target_name: ''
+  rotate_on_unlock: ''
   type: ''
 resources:
   requests:

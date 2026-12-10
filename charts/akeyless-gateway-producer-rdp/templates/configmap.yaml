@@ -10,8 +10,11 @@ data:
   ProviderType: {{ .Values.config.ProviderType | quote }}
   allow-user-extend-session: {{ .Values.config.allow_user_extend_session | quote }}
   ara-enabled: {{ .Values.config.ara_enabled | quote }}
+  block-parent-target-access: {{ .Values.config.block_parent_target_access | quote }}
   custom-username-template: {{ .Values.config.custom_username_template | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   fixed-user-claim-keyname: {{ .Values.config.fixed_user_claim_keyname | quote }}
   fixed-user-only: {{ .Values.config.fixed_user_only | quote }}
   host-provider: {{ .Values.config.host_provider | quote }}

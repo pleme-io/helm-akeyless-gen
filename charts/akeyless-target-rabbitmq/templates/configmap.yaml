@@ -10,8 +10,11 @@ data:
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
   key: {{ .Values.config.key | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
   max-versions: {{ .Values.config.max_versions | quote }}
   name: {{ .Values.config.name | quote }}
   rabbitmq-server-uri: {{ .Values.config.rabbitmq_server_uri | quote }}
   rabbitmq-server-user: {{ .Values.config.rabbitmq_server_user | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
 {{- end }}

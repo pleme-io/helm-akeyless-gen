@@ -12,6 +12,8 @@ data:
   db-server-certificates: {{ .Values.config.db_server_certificates | quote }}
   db-server-name: {{ .Values.config.db_server_name | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   input-rule: {{ .Values.config.input_rule | toJson | quote }}
   item-custom-fields: {{ .Values.config.item_custom_fields | toJson | quote }}
   mysql-dbname: {{ .Values.config.mysql_dbname | quote }}

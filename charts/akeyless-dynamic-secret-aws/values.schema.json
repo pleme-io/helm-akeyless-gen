@@ -15,11 +15,6 @@
           "description": "AWS access mode: iam_user or assume_role",
           "type": "string"
         },
-        "admin_rotation_interval_days": {
-          "default": 0,
-          "description": "Admin credentials rotation interval in days",
-          "type": "integer"
-        },
         "ara_enabled": {
           "description": "Enable or disable Agentic Runtime Authority rule enforcement for this item.\nMirrors commands.AgenticRulesParams.AraEnabled.",
           "type": "boolean"
@@ -62,9 +57,12 @@
           "description": "Description of the object",
           "type": "string"
         },
-        "enable_admin_rotation": {
-          "default": false,
-          "description": "Automatic admin credentials rotation",
+        "enable_agentic_runtime_authority": {
+          "description": "EnableAra is the documented spelling of AraEnabled; --ara-enabled\nshipped first and stays as an undocumented alias.",
+          "type": "boolean"
+        },
+        "enable_ai_quorum": {
+          "description": "Turns on AI Quorum checks for this item.",
           "type": "boolean"
         },
         "input_rule": {
@@ -115,8 +113,8 @@
           "type": "string"
         },
         "skip_dry_run": {
-          "description": "If set, dry-run will be skipped",
-          "type": "string"
+          "description": "If set, dry-run will be skipped [true/false]",
+          "type": "boolean"
         },
         "tags": {
           "description": "Tags for the producer",

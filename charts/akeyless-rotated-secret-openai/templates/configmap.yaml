@@ -13,12 +13,17 @@ data:
   auto-rotate: {{ .Values.config.auto_rotate | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
+  enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}
+  enable-ai-quorum: {{ .Values.config.enable_ai_quorum | quote }}
   input-rule: {{ .Values.config.input_rule | toJson | quote }}
   key: {{ .Values.config.key | quote }}
+  lock-on-read: {{ .Values.config.lock_on_read | quote }}
+  lock-ttl: {{ .Values.config.lock_ttl | quote }}
   max-versions: {{ .Values.config.max_versions | quote }}
   name: {{ .Values.config.name | quote }}
   output-rule: {{ .Values.config.output_rule | toJson | quote }}
   password-length: {{ .Values.config.password_length | quote }}
+  rotate-on-unlock: {{ .Values.config.rotate_on_unlock | quote }}
   rotation-event-in: {{ .Values.config.rotation_event_in | toJson | quote }}
   rotation-hour: {{ .Values.config.rotation_hour | quote }}
   rotation-interval: {{ .Values.config.rotation_interval | quote }}

@@ -15,6 +15,10 @@
           "description": "A JSON array list of redis ACL rules to attach to the created user. For available rules see the ACL CAT command https://redis.io/commands/acl-cat\nBy default the user will have permissions to read all keys '[\"~*\", \"+@read\"]'",
           "type": "string"
         },
+        "ara_enabled": {
+          "description": "Enable or disable Agentic Runtime Authority rule enforcement for this item.\nMirrors commands.AgenticRulesParams.AraEnabled.",
+          "type": "boolean"
+        },
         "custom_username_template": {
           "description": "Customize how temporary usernames are generated using go template",
           "type": "string"
@@ -32,6 +36,13 @@
           "description": "Redis host",
           "type": "string"
         },
+        "input_rule": {
+          "description": "Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)\nMirrors commands.AgenticRulesParams — kept separate because ResourceDS\ncannot embed it (different package, different struct layout).",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
         "item_custom_fields": {
           "additionalProperties": {
             "type": "string"
@@ -44,6 +55,13 @@
           "minLength": 1,
           "type": "string"
         },
+        "output_rule": {
+          "description": "Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
         "password_length": {
           "description": "The length of the password to be generated",
           "type": "string"
@@ -55,6 +73,10 @@
         },
         "producer_encryption_key_name": {
           "description": "Dynamic producer encryption key",
+          "type": "string"
+        },
+        "skip_dry_run": {
+          "description": "If set, dry-run will be skipped",
           "type": "string"
         },
         "ssl": {
@@ -71,6 +93,21 @@
         },
         "target_name": {
           "description": "Target name associated with this producer",
+          "type": "string"
+        },
+        "use_capital_letters": {
+          "description": "Specifies whether the generated temporary password must contain at least one uppercase character from the ISO basic Latin alphabet (A to Z). [true/false]",
+          "type": "string"
+        },
+        "use_lower_letters": {
+          "description": "Specifies whether the generated temporary password must contain at least one lowercase character from the ISO basic Latin alphabet (a to z). [true/false]",
+          "type": "string"
+        },
+        "use_numbers": {
+          "description": "Specifies whether the generated temporary password must contain at least one numeric character (0 to 9). [true/false]",
+          "type": "string"
+        },
+        "use_special_characters": {
           "type": "string"
         },
         "user_ttl": {

@@ -11,6 +11,10 @@
     },
     "config": {
       "properties": {
+        "ara_enabled": {
+          "description": "Enable or disable Agentic Runtime Authority rule enforcement for this item.\nMirrors commands.AgenticRulesParams.AraEnabled.",
+          "type": "boolean"
+        },
         "delete_protection": {
           "description": "Enable delete protection",
           "type": "boolean"
@@ -42,6 +46,13 @@
           "description": "GitLab group name",
           "type": "string"
         },
+        "input_rule": {
+          "description": "Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)\nMirrors commands.AgenticRulesParams — kept separate because ResourceDS\ncannot embed it (different package, different struct layout).",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
         "installation_organization": {
           "description": "GitLab organization",
           "type": "string"
@@ -56,6 +67,17 @@
         "name": {
           "description": "Dynamic secret name",
           "minLength": 1,
+          "type": "string"
+        },
+        "output_rule": {
+          "description": "Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "skip_dry_run": {
+          "description": "If set, dry-run will be skipped",
           "type": "string"
         },
         "tags": {

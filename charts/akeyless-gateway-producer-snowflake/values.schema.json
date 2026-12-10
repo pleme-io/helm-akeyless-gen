@@ -1,0 +1,281 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "autoscaling": {
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "config": {
+      "properties": {
+        "account": {
+          "description": "Account name",
+          "type": "string"
+        },
+        "account_password": {
+          "description": "Database Password",
+          "type": "string"
+        },
+        "account_username": {
+          "description": "Database Username",
+          "type": "string"
+        },
+        "ara_enabled": {
+          "description": "Enable or disable Agentic Runtime Authority rule enforcement for this item.\nMirrors commands.AgenticRulesParams.AraEnabled.",
+          "type": "boolean"
+        },
+        "auth_mode": {
+          "default": "password",
+          "description": "The authentication mode for the temporary user [password/key]",
+          "type": "string"
+        },
+        "custom_username_template": {
+          "description": "Customize how temporary usernames are generated using go template",
+          "type": "string"
+        },
+        "db_name": {
+          "description": "Database name",
+          "type": "string"
+        },
+        "delete_protection": {
+          "description": "Protection from accidental deletion of this object [true/false]",
+          "type": "string"
+        },
+        "input_rule": {
+          "description": "Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)\nMirrors commands.AgenticRulesParams — kept separate because ResourceDS\ncannot embed it (different package, different struct layout).",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "item_custom_fields": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Additional custom fields to associate with the item",
+          "type": "object"
+        },
+        "key_algo": {
+          "type": "string"
+        },
+        "name": {
+          "description": "Dynamic secret name",
+          "minLength": 1,
+          "type": "string"
+        },
+        "output_rule": {
+          "description": "Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "password_length": {
+          "description": "The length of the password to be generated",
+          "type": "string"
+        },
+        "private_key": {
+          "description": "RSA Private key (base64 encoded)",
+          "type": "string"
+        },
+        "private_key_passphrase": {
+          "description": "The Private key passphrase",
+          "type": "string"
+        },
+        "role": {
+          "description": "User role",
+          "type": "string"
+        },
+        "skip_dry_run": {
+          "description": "If set, dry-run will be skipped",
+          "type": "string"
+        },
+        "tags": {
+          "description": "Add tags attached to this object",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "target_name": {
+          "description": "Target name",
+          "type": "string"
+        },
+        "use_capital_letters": {
+          "description": "Specifies whether the generated temporary password must contain at least one uppercase character from the ISO basic Latin alphabet (A to Z). [true/false]",
+          "type": "string"
+        },
+        "use_lower_letters": {
+          "description": "Specifies whether the generated temporary password must contain at least one lowercase character from the ISO basic Latin alphabet (a to z). [true/false]",
+          "type": "string"
+        },
+        "use_numbers": {
+          "description": "Specifies whether the generated temporary password must contain at least one numeric character (0 to 9). [true/false]",
+          "type": "string"
+        },
+        "use_special_characters": {
+          "type": "string"
+        },
+        "user_ttl": {
+          "default": "24h",
+          "description": "User TTL",
+          "type": "string"
+        },
+        "warehouse": {
+          "description": "Warehouse name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "type": "object"
+    },
+    "image": {
+      "properties": {
+        "pullPolicy": {
+          "enum": [
+            "Always",
+            "IfNotPresent",
+            "Never"
+          ],
+          "type": "string"
+        },
+        "repository": {
+          "type": "string"
+        },
+        "tag": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "monitoring": {
+      "properties": {
+        "alerting": {
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "interval": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "port": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "networkPolicy": {
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "pdb": {
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "ports": {
+      "items": {
+        "properties": {
+          "containerPort": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "protocol": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "replicaCount": {
+      "default": 1,
+      "type": "integer"
+    },
+    "resources": {
+      "properties": {
+        "limits": {
+          "properties": {
+            "cpu": {
+              "type": "string"
+            },
+            "memory": {
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "requests": {
+          "properties": {
+            "cpu": {
+              "type": "string"
+            },
+            "memory": {
+              "type": "string"
+            }
+          },
+          "type": "object"
+        }
+      },
+      "type": "object"
+    },
+    "service": {
+      "properties": {
+        "ports": {
+          "items": {
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "port": {
+                "type": "integer"
+              },
+              "protocol": {
+                "type": "string"
+              },
+              "targetPort": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "type": {
+          "enum": [
+            "ClusterIP",
+            "NodePort",
+            "LoadBalancer"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "title": "akeyless_gateway_producer_snowflake values",
+  "type": "object"
+}

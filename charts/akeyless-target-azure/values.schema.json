@@ -25,6 +25,10 @@
           "description": "Type of connection [credentials/cloud-identity]",
           "type": "string"
         },
+        "delete_protection": {
+          "description": "Enable delete protection",
+          "type": "boolean"
+        },
         "description": {
           "description": "Target description",
           "type": "string"

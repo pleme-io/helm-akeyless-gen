@@ -15,6 +15,10 @@
           "description": "Splunk token audience (required when using token authentication for rotation)",
           "type": "string"
         },
+        "delete_protection": {
+          "description": "Enable delete protection",
+          "type": "boolean"
+        },
         "description": {
           "description": "Target description",
           "type": "string"
@@ -30,6 +34,10 @@
         "name": {
           "description": "Target name",
           "minLength": 1,
+          "type": "string"
+        },
+        "splunk_token": {
+          "description": "Splunk Token (used when authenticating with token)",
           "type": "string"
         },
         "token_owner": {

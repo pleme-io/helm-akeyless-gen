@@ -123,7 +123,7 @@
           "type": "string"
         },
         "product_type": {
-          "description": "Choose the relevant product type for the auth method [sm, sra, pm, dp, ca]",
+          "description": "Choose the relevant product type for the auth method [sm, sra, pm, dp, ca, ara]",
           "items": {
             "type": "string"
           },

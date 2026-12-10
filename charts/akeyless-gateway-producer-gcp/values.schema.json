@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "autoscaling": {
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "config": {
+      "properties": {
+        "access_type": {
+          "type": "string"
+        },
+        "ara_enabled": {
+          "description": "Enable or disable Agentic Runtime Authority rule enforcement for this item.\nMirrors commands.AgenticRulesParams.AraEnabled.",
+          "type": "boolean"
+        },
+        "custom_username_template": {
+          "description": "Customize how temporary usernames are generated using go template",
+          "type": "string"
+        },
+        "delete_protection": {
+          "description": "Protection from accidental deletion of this object [true/false]",
+          "type": "string"
+        },
+        "fixed_user_claim_keyname": {
+          "default": "ext_email",
+          "description": "For externally provided users, denotes the key-name of IdP claim to extract the username from (Relevant only when --access-type=external)",
+          "type": "string"
+        },
+        "gcp_cred_type": {
+          "type": "string"
+        },
+        "gcp_key": {
+          "description": "Base64-encoded service account private key text",
+          "type": "string"
+        },
+        "gcp_key_algo": {
+          "description": "Service account key algorithm, e.g. KEY_ALG_RSA_1024 (Relevant only when --access-type=sa and --gcp-cred-type=key)",
+          "type": "string"
+        },
+        "gcp_project_id": {
+          "description": "GCP Project ID override for dynamic secret operations",
+          "type": "string"
+        },
+        "gcp_sa_email": {
+          "description": "The email of the fixed service account to generate keys or tokens for (Relevant only when --access-type=sa and --service-account-type=fixed)",
+          "type": "string"
+        },
+        "gcp_token_scopes": {
+          "description": "Access token scopes list, e.g. scope1,scope2 (Relevant only when --access-type=sa; required when --gcp-cred-type=token)",
+          "type": "string"
+        },
+        "input_rule": {
+          "description": "Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)\nMirrors commands.AgenticRulesParams — kept separate because ResourceDS\ncannot embed it (different package, different struct layout).",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "item_custom_fields": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Additional custom fields to associate with the item",
+          "type": "object"
+        },
+        "name": {
+          "description": "Dynamic secret name",
+          "minLength": 1,
+          "type": "string"
+        },
+        "output_rule": {
+          "description": "Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "producer_encryption_key_name": {
+          "description": "Dynamic producer encryption key",
+          "type": "string"
+        },
+        "role_binding": {
+          "description": "Role binding definitions in JSON format (Relevant only when --access-type=sa and --service-account-type=dynamic)",
+          "type": "string"
+        },
+        "role_names": {
+          "description": "Comma-separated list of GCP roles to assign to the user (Relevant only when --access-type=external)",
+          "type": "string"
+        },
+        "secure_access_delay": {
+          "description": "The delay duration, in seconds, to wait after generating just-in-time credentials. Accepted range: 0-120 seconds",
+          "type": "integer"
+        },
+        "service_account_type": {
+          "default": "fixed",
+          "description": "The type of the GCP service account. Options [fixed, dynamic] (Relevant only when --access-type=sa)",
+          "type": "string"
+        },
+        "skip_dry_run": {
+          "description": "If set, dry-run will be skipped",
+          "type": "string"
+        },
+        "tags": {
+          "description": "Add tags attached to this object",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
+        "target_name": {
+          "description": "Target name",
+          "type": "string"
+        },
+        "user_ttl": {
+          "default": "60m",
+          "description": "User TTL",
+          "type": "string"
+        }
+      },
+      "required": [
+        "name"
+      ],
+      "type": "object"
+    },
+    "image": {
+      "properties": {
+        "pullPolicy": {
+          "enum": [
+            "Always",
+            "IfNotPresent",
+            "Never"
+          ],
+          "type": "string"
+        },
+        "repository": {
+          "type": "string"
+        },
+        "tag": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "monitoring": {
+      "properties": {
+        "alerting": {
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            }
+          },
+          "type": "object"
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "interval": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "port": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "networkPolicy": {
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "pdb": {
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "ports": {
+      "items": {
+        "properties": {
+          "containerPort": {
+            "type": "integer"
+          },
+          "name": {
+            "type": "string"
+          },
+          "protocol": {
+            "type": "string"
+          }
+        },
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "replicaCount": {
+      "default": 1,
+      "type": "integer"
+    },
+    "resources": {
+      "properties": {
+        "limits": {
+          "properties": {
+            "cpu": {
+              "type": "string"
+            },
+            "memory": {
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "requests": {
+          "properties": {
+            "cpu": {
+              "type": "string"
+            },
+            "memory": {
+              "type": "string"
+            }
+          },
+          "type": "object"
+        }
+      },
+      "type": "object"
+    },
+    "service": {
+      "properties": {
+        "ports": {
+          "items": {
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "port": {
+                "type": "integer"
+              },
+              "protocol": {
+                "type": "string"
+              },
+              "targetPort": {
+                "type": "string"
+              }
+            },
+            "type": "object"
+          },
+          "type": "array"
+        },
+        "type": {
+          "enum": [
+            "ClusterIP",
+            "NodePort",
+            "LoadBalancer"
+          ],
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "title": "akeyless_gateway_producer_gcp values",
+  "type": "object"
+}

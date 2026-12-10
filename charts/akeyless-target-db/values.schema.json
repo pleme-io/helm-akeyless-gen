@@ -23,6 +23,18 @@
           "description": "(Optional) Tenant id (relevant for \"cloud-service-provider\" only)",
           "type": "string"
         },
+        "client_certificate": {
+          "description": "Client certificate for mutual TLS",
+          "type": "string"
+        },
+        "client_key_passphrase": {
+          "description": "Client private key passphrase for mutual TLS",
+          "type": "string"
+        },
+        "client_private_key": {
+          "description": "Client private key for mutual TLS",
+          "type": "string"
+        },
         "cloud_service_provider": {
           "description": "(Optional) Cloud service provider (currently only supports Azure)",
           "type": "string"
@@ -54,9 +66,17 @@
           "minLength": 1,
           "type": "string"
         },
+        "delete_protection": {
+          "description": "Enable delete protection",
+          "type": "boolean"
+        },
         "description": {
           "description": "Target description",
           "type": "string"
+        },
+        "enable_mtls": {
+          "description": "Enable mutual TLS",
+          "type": "boolean"
         },
         "host": {
           "description": "Database hostname",
@@ -117,6 +137,10 @@
         },
         "port": {
           "description": "Database port",
+          "type": "string"
+        },
+        "skip_server_name_validation": {
+          "description": "(Optional) Skip server name verification",
           "type": "string"
         },
         "snowflake_account": {

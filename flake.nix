@@ -9,9 +9,14 @@
       url = "github:pleme-io/forge";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    iac-forge-cli.url = "github:pleme-io/iac-forge-cli";
+    akeyless-terraform-resources = {
+      url = "github:pleme-io/akeyless-terraform-resources";
+      flake = false;
+    };
   };
 
-  outputs = { self, nixpkgs, flake-utils, substrate, forge }:
+  outputs = { self, nixpkgs, flake-utils, substrate, forge, iac-forge-cli, akeyless-terraform-resources }:
     flake-utils.lib.eachDefaultSystem (system:
       let
         pkgs = import nixpkgs { inherit system; };
@@ -40,6 +45,13 @@
               && builtins.pathExists (./charts + "/${name}/Chart.yaml"))
             (builtins.readDir ./charts));
 
+        surface = iac-forge-cli.lib.surface {
+          inherit pkgs;
+          backend = "helm";
+          source = akeyless-terraform-resources;
+          src = self;
+        };
+
         helmApps = substrateLib.mkHelmAllApps {
           charts = chartDefs;
           # No libChartDir: these are self-contained generated charts with no
@@ -51,7 +63,9 @@
         # `nix run .#release` — what helm-monorepo-auto-release.yml INVOKES.
         # The shim is not a wrapper around nothing; without this attribute the
         # workflow fails at the first step.
-        apps = helmApps;
+        apps = helmApps // { generate = surface.app; };
+
+        checks.generation = surface.check;
 
         packages.default = pkgs.runCommand "helm-akeyless-gen" { src = self; } ''
           mkdir -p $out/share/helm/charts

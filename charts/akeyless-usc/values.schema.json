@@ -19,6 +19,10 @@
           "description": "Description of the universal secrets",
           "type": "string"
         },
+        "gcp_project_id": {
+          "description": "The GCP project to create the secret in (GCP only). Required when the connector spans multiple projects or uses folder/organization scope.",
+          "type": "string"
+        },
         "namespace": {
           "description": "The namespace (relevant for Hashi vault target)",
           "type": "string"
@@ -34,9 +38,20 @@
           "description": "Optional, create secret in a specific region (GCP only).\nIf empty, a global secret will be created (provider default).",
           "type": "string"
         },
+        "remote_secret_activation_date": {
+          "description": "Activation date for the secret on the remote endpoint, in UTC format: YYYY-MM-DDTHH:MM:SSZ",
+          "type": "string"
+        },
+        "remote_secret_expires": {
+          "description": "Expiration time for the secret on the remote endpoint, in UTC format: YYYY-MM-DDTHH:MM:SSZ",
+          "type": "string"
+        },
         "secret_name": {
           "description": "Name for the new universal secrets",
           "minLength": 1,
+          "type": "string"
+        },
+        "selected_repositories": {
           "type": "string"
         },
         "tags": {

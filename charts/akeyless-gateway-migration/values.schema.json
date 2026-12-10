@@ -176,6 +176,19 @@
           "description": "Conjur username used to authenticate (relevant only for Conjur migration).",
           "type": "string"
         },
+        "delete_remote": {
+          "description": "Delete the secret from the remote target as well, relevant only when usc-name is not empty (relevant only for HasiCorp Vault migration)",
+          "type": "boolean"
+        },
+        "enable_password_policy": {
+          "default": "false",
+          "description": "Enable password policy for rotated secrets created for Local and Domain users (Relevant only for Active Directory migration)",
+          "type": "string"
+        },
+        "exclude_hosts": {
+          "description": "A comma separated list of IPs, CIDR ranges, or DNS names to exclude from the scan",
+          "type": "string"
+        },
         "expiration_event_in": {
           "description": "How many days before the expiration of the certificate would you like to be notified.",
           "items": {
@@ -194,6 +207,10 @@
         "hashi_json": {
           "default": "true",
           "description": "Import secret key as json value or independent secrets (relevant only for HasiCorp Vault migration) [true/false]",
+          "type": "string"
+        },
+        "hashi_metadata_mode": {
+          "description": "Controls the amount of HashiCorp Vault secret metadata migrated with each secret value. Options: none|minimal|full",
           "type": "string"
         },
         "hashi_ns": {
@@ -266,6 +283,10 @@
           "minLength": 1,
           "type": "string"
         },
+        "password_length": {
+          "description": "The length of the password to be generated (between 8 and 50). Relevant only for Active Directory migration when enable-password-policy is true.",
+          "type": "string"
+        },
         "port_ranges": {
           "default": "443",
           "description": "A comma separated list of port ranges\nExamples: \"80,443\" or \"80,443,8080-8090\" or \"443\"",
@@ -310,13 +331,26 @@
           "minLength": 1,
           "type": "string"
         },
+        "skip_dry_run": {
+          "default": "false",
+          "description": "Skip dry-run validation for rotated secrets created for Local and Domain users (Relevant only for Active Directory migration)",
+          "type": "string"
+        },
         "target_location": {
           "description": "Target location in Akeyless for imported secrets",
           "minLength": 1,
           "type": "string"
         },
+        "target_name": {
+          "description": "Name of existing target to use to create the migration",
+          "type": "string"
+        },
         "type": {
           "description": "Migration type (hashi/aws/gcp/k8s/azure_kv/conjur/active_directory/server_inventory/certificate)",
+          "type": "string"
+        },
+        "usc_name": {
+          "description": "Universal Secret Connector name",
           "type": "string"
         },
         "use_gw_cloud_identity": {

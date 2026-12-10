@@ -15,16 +15,25 @@
           "default": "http",
           "type": "string"
         },
+        "delete_protection": {
+          "description": "Enable delete protection",
+          "type": "boolean"
+        },
         "description": {
           "description": "Target description",
           "type": "string"
         },
         "dns_target_creds": {
-          "description": "Name of existing cloud target for DNS credentials. Required when acme-challenge=dns. Supported: AWS, Azure, GCP targets",
+          "description": "Name of existing cloud target for DNS credentials. Required when acme-challenge=dns. Supported: AWS, Azure, GCP, Cloudflare targets",
+          "type": "string"
+        },
+        "dns_zone": {
+          "description": "Cloudflare DNS zone identifier.\nRequired when dns-target-creds points to Cloudflare target",
           "type": "string"
         },
         "email": {
           "description": "Email address for ACME account registration",
+          "minLength": 1,
           "type": "string"
         },
         "gcp_project": {
@@ -32,7 +41,7 @@
           "type": "string"
         },
         "hosted_zone": {
-          "description": "AWS Route53 hosted zone ID. Required when dns-target-creds points to AWS target",
+          "description": "AWS Route53 hosted zone ID.\nRequired when dns-target-creds points to AWS target",
           "type": "string"
         },
         "key": {
@@ -62,6 +71,7 @@
         }
       },
       "required": [
+        "email",
         "name"
       ],
       "type": "object"

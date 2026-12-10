@@ -15,6 +15,10 @@
           "description": "Admin credentials rotation interval in days",
           "type": "integer"
         },
+        "ara_enabled": {
+          "description": "Enable or disable Agentic Runtime Authority rule enforcement for this item.\nMirrors commands.AgenticRulesParams.AraEnabled.",
+          "type": "boolean"
+        },
         "create_sync_url": {
           "description": "URL to call on create/sync",
           "minLength": 1,
@@ -33,6 +37,13 @@
           "description": "Enable admin credentials rotation",
           "type": "boolean"
         },
+        "input_rule": {
+          "description": "Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)\nMirrors commands.AgenticRulesParams — kept separate because ResourceDS\ncannot embed it (different package, different struct layout).",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
         "item_custom_fields": {
           "additionalProperties": {
             "type": "string"
@@ -44,6 +55,13 @@
           "description": "Dynamic secret name",
           "minLength": 1,
           "type": "string"
+        },
+        "output_rule": {
+          "description": "Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
         },
         "payload": {
           "description": "Custom payload to send to the URL",
@@ -60,6 +78,10 @@
         },
         "rotate_sync_url": {
           "description": "URL to call on rotate",
+          "type": "string"
+        },
+        "skip_dry_run": {
+          "description": "If set, dry-run will be skipped",
           "type": "string"
         },
         "tags": {

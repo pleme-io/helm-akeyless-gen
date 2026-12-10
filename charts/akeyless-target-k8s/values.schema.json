@@ -11,6 +11,10 @@
     },
     "config": {
       "properties": {
+        "delete_protection": {
+          "description": "Enable delete protection",
+          "type": "boolean"
+        },
         "description": {
           "description": "Target description",
           "type": "string"

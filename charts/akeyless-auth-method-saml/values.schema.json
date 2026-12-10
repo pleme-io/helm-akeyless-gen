@@ -89,7 +89,7 @@
           "type": "string"
         },
         "product_type": {
-          "description": "Choose the relevant product type for the auth method [sm, sra, pm, dp, ca]",
+          "description": "Choose the relevant product type for the auth method [sm, sra, pm, dp, ca, ara]",
           "items": {
             "type": "string"
           },
@@ -106,6 +106,10 @@
           "description": "Unique identifier attribute name in the SAML assertion",
           "minLength": 1,
           "type": "string"
+        },
+        "use_dedicated_saml_urls": {
+          "description": "Use dedicated per-access-id SP URLs for login",
+          "type": "boolean"
         }
       },
       "required": [

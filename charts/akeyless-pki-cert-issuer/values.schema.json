@@ -43,6 +43,10 @@
           "description": "Automatically renew certificates before expiration",
           "type": "boolean"
         },
+        "basic_constraints": {
+          "description": "Defines the X.509 Basic Constraints extension for certificates issued by this PKI issuer template",
+          "type": "string"
+        },
         "ca_target": {
           "description": "Name of existing CA target (required in Public CA mode)",
           "type": "string"

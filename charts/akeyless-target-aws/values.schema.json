@@ -11,6 +11,10 @@
     },
     "config": {
       "properties": {
+        "delete_protection": {
+          "description": "Protection from accidental deletion of this object [true/false]",
+          "type": "string"
+        },
         "description": {
           "description": "Target description",
           "type": "string"

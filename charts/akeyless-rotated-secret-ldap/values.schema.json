@@ -14,6 +14,10 @@
         "ProviderType": {
           "type": "string"
         },
+        "ara_enabled": {
+          "description": "Enable or disable Agentic Runtime Authority rule enforcement for this item.\nWhen false, user-defined input/output rules are stored but not enforced;\nthe base security validation still runs.\n\nAraEnabled is tri-state (nil/true/false), not a plain bool: it self-encodes\nits wire value (see akl.OptionalBool) so an explicit false survives the\ncurl-proxy relay instead of being dropped like a default-false bool flag.",
+          "type": "boolean"
+        },
         "authentication_credentials": {
           "default": "use-user-creds",
           "description": "Credentials to connect with: use-user-creds or use-target-creds",
@@ -35,8 +39,19 @@
           "description": "Host provider type [explicit/target]",
           "type": "string"
         },
+        "input_rule": {
+          "description": "Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
         "key": {
           "description": "Encryption key name for the secret value",
+          "type": "string"
+        },
+        "lock_during_sra_session": {
+          "description": "Lock this secret for read/update while an SRA session is active",
           "type": "string"
         },
         "max_versions": {
@@ -48,12 +63,18 @@
           "minLength": 1,
           "type": "string"
         },
+        "output_rule": {
+          "description": "Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
         "password_length": {
           "description": "Length of the password to be generated",
           "type": "string"
         },
         "rotate_after_disconnect": {
-          "default": "false",
           "description": "Rotate after SRA session ends [true/false]",
           "type": "string"
         },
@@ -81,6 +102,10 @@
           "minLength": 1,
           "type": "string"
         },
+        "skip_dry_run": {
+          "description": "If set, dry-run will be skipped",
+          "type": "string"
+        },
         "tags": {
           "description": "Tags for the rotated secret",
           "items": {
@@ -89,7 +114,7 @@
           "type": "array"
         },
         "target": {
-          "description": "A list of linked targets to be associated, Relevant only for Secure Remote Access for ssh cert issuer, ldap rotated secret and ldap dynamic secret, To specify multiple targets use argument multiple times",
+          "description": "A list of targets to be associated with an SRA item, To specify multiple targets use argument multiple times",
           "items": {
             "type": "string"
           },
@@ -98,6 +123,21 @@
         "target_name": {
           "description": "Target name to associate",
           "minLength": 1,
+          "type": "string"
+        },
+        "use_capital_letters": {
+          "description": "Specifies whether the generated temporary password must contain at least one uppercase character from the ISO basic Latin alphabet (A to Z). [true/false]",
+          "type": "string"
+        },
+        "use_lower_letters": {
+          "description": "Specifies whether the generated temporary password must contain at least one lowercase character from the ISO basic Latin alphabet (a to z). [true/false]",
+          "type": "string"
+        },
+        "use_numbers": {
+          "description": "Specifies whether the generated temporary password must contain at least one numeric character (0 to 9). [true/false]",
+          "type": "string"
+        },
+        "use_special_characters": {
           "type": "string"
         },
         "user_attribute": {

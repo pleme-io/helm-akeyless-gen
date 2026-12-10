@@ -15,6 +15,10 @@
           "description": "Allow this role to view analytics",
           "type": "string"
         },
+        "ara_reports_access": {
+          "description": "Allow this role to view Agentic Runtime Authority Dashboard. Currently only 'none', 'scoped',\n'all' values are supported.",
+          "type": "string"
+        },
         "audit_access": {
           "description": "Allow this role to view audit logs",
           "type": "string"
@@ -48,6 +52,10 @@
         },
         "gw_analytics_access": {
           "description": "Allow this role to view gateway analytics",
+          "type": "string"
+        },
+        "isi_access": {
+          "description": "Allow this role to access Identity & Secrets Intelligence. Currently only 'none', 'scoped' and 'all'\nvalues are supported.",
           "type": "string"
         },
         "name": {

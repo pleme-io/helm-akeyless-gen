@@ -16,6 +16,13 @@
           "description": "Server certificate TTL in days",
           "type": "integer"
         },
+        "expiration_event_in": {
+          "description": "How many days before the expiration of the certificate would you like to be notified.",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        },
         "hostname": {
           "description": "Hostname",
           "minLength": 1,

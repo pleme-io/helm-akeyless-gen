@@ -37,6 +37,11 @@
           },
           "type": "array"
         },
+        "child_ttl_limit": {
+          "default": 43200,
+          "description": "Maximum child token ttl allowed in uid-create-child-token",
+          "type": "integer"
+        },
         "delete_protection": {
           "description": "Enable delete protection",
           "type": "boolean"
@@ -82,16 +87,28 @@
           "type": "string"
         },
         "product_type": {
-          "description": "Choose the relevant product type for the auth method [sm, sra, pm, dp, ca]",
+          "description": "Choose the relevant product type for the auth method [sm, sra, pm, dp, ca, ara]",
           "items": {
             "type": "string"
           },
           "type": "array"
         },
+        "tree_length": {
+          "default": 200,
+          "description": "Maximum UID tree depth allowed (child of child of ...)",
+          "type": "integer"
+        },
         "ttl": {
           "default": 60,
           "description": "Token TTL in seconds",
           "type": "integer"
+        },
+        "uid_expiration_event_at": {
+          "description": "Notify when this percent of the token TTL has elapsed (1-99).",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
         }
       },
       "required": [

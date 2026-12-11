@@ -40,7 +40,7 @@ config:
   password_length: ''
   producer_encryption_key_name: ''
   secure_access_delay: 0
-  skip_dry_run: false
+  skip_dry_run: ''
   tags: []
   target_name: ''
   use_capital_letters: ''

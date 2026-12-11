@@ -36,7 +36,7 @@ config:
   private_key: ''
   private_key_passphrase: ''
   role: ''
-  skip_dry_run: false
+  skip_dry_run: ''
   tags: []
   target_name: ''
   use_capital_letters: ''

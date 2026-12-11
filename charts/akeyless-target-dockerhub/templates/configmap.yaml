@@ -7,6 +7,7 @@ metadata:
   labels:
     {{- include "akeyless-target-dockerhub.labels" . | nindent 4 }}
 data:
+  custom-field: {{ .Values.config.custom_field | toJson | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
   dockerhub-username: {{ .Values.config.dockerhub_username | quote }}

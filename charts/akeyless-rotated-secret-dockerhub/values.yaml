@@ -35,7 +35,7 @@ config:
   rotation_event_in: []
   rotation_hour: 0
   rotation_interval: ''
-  skip_dry_run: false
+  skip_dry_run: ''
   tags: []
   target_name: ''
   use_capital_letters: ''

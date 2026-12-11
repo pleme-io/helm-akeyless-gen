@@ -17,6 +17,7 @@ service:
     protocol: TCP
 config:
   access_mode: ''
+  admin_rotation_interval_days: 0
   ara_enabled: false
   aws_access_key_id: ''
   aws_access_secret_key: ''
@@ -28,6 +29,7 @@ config:
   aws_user_programmatic_access: false
   custom_username_template: ''
   delete_protection: ''
+  enable_admin_rotation: false
   enable_agentic_runtime_authority: false
   enable_ai_quorum: false
   input_rule: []
@@ -39,7 +41,7 @@ config:
   region: ''
   secure_access_delay: 0
   session_tags: ''
-  skip_dry_run: false
+  skip_dry_run: ''
   tags: []
   target_name: ''
   transitive_tag_keys: ''

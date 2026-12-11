@@ -43,7 +43,12 @@ config:
   mongodb_default_auth_db: ''
   mongodb_uri_options: ''
   name: ''
+  oracle_failover_timeout: 0
   oracle_service_name: ''
+  oracle_standby_host: ''
+  oracle_standby_port: ''
+  oracle_standby_remove: false
+  oracle_standby_service: ''
   oracle_wallet_login_type: ''
   oracle_wallet_p12_file_data: ''
   oracle_wallet_sso_file_data: ''

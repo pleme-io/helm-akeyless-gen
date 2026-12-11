@@ -55,8 +55,10 @@ config:
   postal_code: ''
   protect_certificates: false
   province: ''
+  scep_azure_target: ''
   scep_challenge_type: ''
   scep_password: ''
+  scep_ra_key_name: ''
   scheduled_renew: 0
   server_flag: false
   signer_key_name: ''

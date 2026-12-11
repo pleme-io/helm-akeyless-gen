@@ -123,8 +123,28 @@
           "minLength": 1,
           "type": "string"
         },
+        "oracle_failover_timeout": {
+          "description": "Connection timeout per host in seconds, 1-60 (default 3). Requires --oracle-standby-host.",
+          "type": "integer"
+        },
         "oracle_service_name": {
           "description": "Oracle service name",
+          "type": "string"
+        },
+        "oracle_standby_host": {
+          "description": "Standby DB host. Setting it turns on Primary + Standby mode. On update, the standby flags replace the stored standby.",
+          "type": "string"
+        },
+        "oracle_standby_port": {
+          "default": "the primary port). Requires --oracle-standby-host.",
+          "type": "string"
+        },
+        "oracle_standby_remove": {
+          "description": "Remove the standby and return the target to Single Host mode (update only).",
+          "type": "boolean"
+        },
+        "oracle_standby_service": {
+          "default": "--oracle-service-name). Requires --oracle-standby-host.",
           "type": "string"
         },
         "oracle_wallet_login_type": {

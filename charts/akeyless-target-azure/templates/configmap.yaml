@@ -10,6 +10,7 @@ data:
   azure-cloud: {{ .Values.config.azure_cloud | quote }}
   client-id: {{ .Values.config.client_id | quote }}
   connection-type: {{ .Values.config.connection_type | quote }}
+  custom-field: {{ .Values.config.custom_field | toJson | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
   key: {{ .Values.config.key | quote }}

@@ -20,6 +20,7 @@ config:
   ara_enabled: false
   authentication_credentials: ''
   auto_rotate: ''
+  custom_field: {}
   delete_protection: false
   description: ''
   enable_agentic_runtime_authority: false
@@ -46,7 +47,7 @@ config:
   rotator_type: ''
   same_password: ''
   secure_access_target_type: ''
-  skip_dry_run: false
+  skip_dry_run: ''
   tags: []
   target: []
   target_name: ''

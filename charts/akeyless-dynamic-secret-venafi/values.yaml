@@ -34,7 +34,7 @@ config:
   root_first_in_chain: false
   sign_using_akeyless_pki: false
   signer_key_name: ''
-  skip_dry_run: false
+  skip_dry_run: ''
   store_private_key: false
   tags: []
   target_name: ''

@@ -19,6 +19,7 @@ config:
   azure_cloud: ''
   client_id: ''
   connection_type: ''
+  custom_field: {}
   delete_protection: false
   description: ''
   key: ''

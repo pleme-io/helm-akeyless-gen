@@ -16,6 +16,7 @@ service:
     targetPort: http
     protocol: TCP
 config:
+  custom_field: {}
   delete_protection: ''
   description: ''
   generate_external_id: false

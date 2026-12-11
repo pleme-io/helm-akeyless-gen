@@ -38,7 +38,7 @@ config:
   producer_encryption_key_name: ''
   secure_access_delay: 0
   secure_access_rd_gateway_server: ''
-  skip_dry_run: false
+  skip_dry_run: ''
   tags: []
   target: []
   target_name: ''

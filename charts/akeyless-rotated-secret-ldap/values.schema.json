@@ -15,7 +15,7 @@
           "type": "string"
         },
         "ara_enabled": {
-          "description": "Enable or disable Agentic Runtime Authority rule enforcement for this item.\nWhen false, user-defined input/output rules are stored but not enforced;\nthe base security validation still runs.\n\nAraEnabled is tri-state (nil/true/false), not a plain bool: it self-encodes\nits wire value (see akl.OptionalBool) so an explicit false survives the\ncurl-proxy relay instead of being dropped like a default-false bool flag.",
+          "description": "Deprecated, use update-item. Enable or disable Agentic Runtime Authority rule enforcement for this item.",
           "type": "boolean"
         },
         "authentication_credentials": {
@@ -27,6 +27,13 @@
           "description": "Whether to automatically rotate every rotation-interval days [true/false]",
           "type": "string"
         },
+        "custom_field": {
+          "additionalProperties": {
+            "type": "string"
+          },
+          "description": "Additional custom fields to associate with the item, to specify multiple fields repeat the argument: --custom-field fieldName1=value1 -c fieldName2=value2",
+          "type": "object"
+        },
         "delete_protection": {
           "description": "Enable delete protection",
           "type": "boolean"
@@ -36,11 +43,11 @@
           "type": "string"
         },
         "enable_agentic_runtime_authority": {
-          "description": "EnableAra is the documented spelling of AraEnabled. Both set the same\nfield; --ara-enabled shipped first and stays as an undocumented alias\nso existing scripts and the Terraform provider keep working.",
+          "description": "Deprecated, use update-item. Turns Agentic Runtime Authority on or off for this item.",
           "type": "boolean"
         },
         "enable_ai_quorum": {
-          "description": "Turns on AI Quorum checks for this item.",
+          "description": "Deprecated, use update-item. Turns on AI Quorum checks for this item.",
           "type": "boolean"
         },
         "host_provider": {
@@ -48,7 +55,7 @@
           "type": "string"
         },
         "input_rule": {
-          "description": "Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)",
+          "description": "Deprecated, use update-item. Agentic input rule in name=...,rule=... format (e.g. name=rule1,rule=Sanitize input)",
           "items": {
             "type": "string"
           },
@@ -80,7 +87,7 @@
           "type": "string"
         },
         "output_rule": {
-          "description": "Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)",
+          "description": "Deprecated, use update-item. Agentic output rule in name=...,rule=... format (e.g. name=rule1,rule=Mask secrets)",
           "items": {
             "type": "string"
           },
@@ -123,8 +130,9 @@
           "type": "string"
         },
         "skip_dry_run": {
-          "description": "If set, dry-run will be skipped [true/false]",
-          "type": "boolean"
+          "deprecated": true,
+          "description": "deprecated, has no effect: removed from the API in v5.0.42; deprecated, has no effect (removed in v5.0.42, since 2026-12-10)",
+          "type": "string"
         },
         "tags": {
           "description": "Tags for the rotated secret",

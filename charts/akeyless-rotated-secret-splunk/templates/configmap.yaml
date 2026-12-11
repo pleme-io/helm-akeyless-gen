@@ -11,6 +11,7 @@ data:
   audience: {{ .Values.config.audience | quote }}
   authentication-credentials: {{ .Values.config.authentication_credentials | quote }}
   auto-rotate: {{ .Values.config.auto_rotate | quote }}
+  custom-field: {{ .Values.config.custom_field | toJson | quote }}
   delete-protection: {{ .Values.config.delete_protection | quote }}
   description: {{ .Values.config.description | quote }}
   enable-agentic-runtime-authority: {{ .Values.config.enable_agentic_runtime_authority | quote }}

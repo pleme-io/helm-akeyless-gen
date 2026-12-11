@@ -20,6 +20,7 @@ config:
   audience: ''
   authentication_credentials: ''
   auto_rotate: ''
+  custom_field: {}
   delete_protection: false
   description: ''
   enable_agentic_runtime_authority: false
@@ -41,7 +42,7 @@ config:
   rotation_hour: 0
   rotation_interval: ''
   rotator_type: ''
-  skip_dry_run: false
+  skip_dry_run: ''
   splunk_token: ''
   tags: []
   target_name: ''

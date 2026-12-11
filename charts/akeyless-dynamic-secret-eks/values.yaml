@@ -34,7 +34,7 @@ config:
   secure_access_allow_port_forwarding: false
   secure_access_cluster_endpoint: ''
   secure_access_delay: 0
-  skip_dry_run: false
+  skip_dry_run: ''
   tags: []
   target_name: ''
   user_ttl: ''

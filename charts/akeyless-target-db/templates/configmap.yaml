@@ -34,7 +34,12 @@ data:
   mongodb-default-auth-db: {{ .Values.config.mongodb_default_auth_db | quote }}
   mongodb-uri-options: {{ .Values.config.mongodb_uri_options | quote }}
   name: {{ .Values.config.name | quote }}
+  oracle-failover-timeout: {{ .Values.config.oracle_failover_timeout | quote }}
   oracle-service-name: {{ .Values.config.oracle_service_name | quote }}
+  oracle-standby-host: {{ .Values.config.oracle_standby_host | quote }}
+  oracle-standby-port: {{ .Values.config.oracle_standby_port | quote }}
+  oracle-standby-remove: {{ .Values.config.oracle_standby_remove | quote }}
+  oracle-standby-service: {{ .Values.config.oracle_standby_service | quote }}
   oracle-wallet-login-type: {{ .Values.config.oracle_wallet_login_type | quote }}
   oracle-wallet-p12-file-data: {{ .Values.config.oracle_wallet_p12_file_data | quote }}
   oracle-wallet-sso-file-data: {{ .Values.config.oracle_wallet_sso_file_data | quote }}

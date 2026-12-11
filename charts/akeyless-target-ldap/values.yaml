@@ -17,6 +17,7 @@ service:
     protocol: TCP
 config:
   bind_dn: ''
+  custom_field: {}
   delete_protection: false
   description: ''
   key: ''

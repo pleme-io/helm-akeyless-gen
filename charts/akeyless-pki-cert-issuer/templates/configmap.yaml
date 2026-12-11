@@ -46,8 +46,10 @@ data:
   postal-code: {{ .Values.config.postal_code | quote }}
   protect-certificates: {{ .Values.config.protect_certificates | quote }}
   province: {{ .Values.config.province | quote }}
+  scep-azure-target: {{ .Values.config.scep_azure_target | quote }}
   scep-challenge-type: {{ .Values.config.scep_challenge_type | quote }}
   scep-password: {{ .Values.config.scep_password | quote }}
+  scep-ra-key-name: {{ .Values.config.scep_ra_key_name | quote }}
   scheduled-renew: {{ .Values.config.scheduled_renew | quote }}
   server-flag: {{ .Values.config.server_flag | quote }}
   signer-key-name: {{ .Values.config.signer_key_name | quote }}

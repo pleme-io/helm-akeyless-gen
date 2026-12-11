@@ -17,6 +17,7 @@ service:
     protocol: TCP
 config:
   connection_type: ''
+  custom_field: {}
   delete_protection: false
   description: ''
   domain: ''

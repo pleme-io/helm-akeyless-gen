@@ -32,7 +32,7 @@ config:
   producer_encryption_key_name: ''
   revoke_sync_url: ''
   rotate_sync_url: ''
-  skip_dry_run: false
+  skip_dry_run: ''
   tags: []
   timeout_sec: 0
   user_ttl: ''

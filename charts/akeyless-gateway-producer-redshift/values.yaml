@@ -33,7 +33,7 @@ config:
   redshift_password: ''
   redshift_port: ''
   redshift_username: ''
-  skip_dry_run: false
+  skip_dry_run: ''
   ssl: false
   tags: []
   target_name: ''

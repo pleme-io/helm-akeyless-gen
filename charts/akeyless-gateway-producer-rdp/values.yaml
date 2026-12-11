@@ -40,7 +40,7 @@ config:
   rdp_user_groups: ''
   secure_access_delay: 0
   secure_access_rd_gateway_server: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target: []
   target_name: ''

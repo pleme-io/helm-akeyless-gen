@@ -131,9 +131,8 @@
           "type": "string"
         },
         "skip_dry_run": {
-          "deprecated": true,
-          "description": "deprecated, has no effect: removed from the API in v5.0.42; deprecated, has no effect (removed in v5.0.42, since 2026-12-10)",
-          "type": "string"
+          "description": "If set, dry-run will be skipped [true/false]",
+          "type": "boolean"
         },
         "splunk_token": {
           "description": "Current Splunk authentication token to store (relevant only for rotator-type=token). If not provided, a new token will be created in Splunk.",

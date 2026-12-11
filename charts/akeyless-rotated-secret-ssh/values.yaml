@@ -47,7 +47,7 @@ config:
   rotator_type: ''
   same_password: ''
   secure_access_target_type: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target: []
   target_name: ''

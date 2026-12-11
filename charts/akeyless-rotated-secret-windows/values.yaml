@@ -43,7 +43,7 @@ config:
   rotation_interval: ''
   rotator_type: ''
   same_password: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target: []
   target_name: ''

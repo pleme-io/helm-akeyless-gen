@@ -34,7 +34,7 @@ config:
   rabbitmq_user_tags: ''
   rabbitmq_user_vhost: ''
   rabbitmq_user_write_permission: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   use_capital_letters: ''

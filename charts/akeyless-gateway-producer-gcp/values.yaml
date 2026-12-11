@@ -38,7 +38,7 @@ config:
   role_names: ''
   secure_access_delay: 0
   service_account_type: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   user_ttl: ''

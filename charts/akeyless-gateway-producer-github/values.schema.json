@@ -79,9 +79,8 @@
           "type": "array"
         },
         "skip_dry_run": {
-          "deprecated": true,
-          "description": "deprecated, has no effect: removed from the API in v5.0.42; deprecated, has no effect (removed in v5.0.42, since 2026-12-10)",
-          "type": "string"
+          "description": "If set, dry-run will be skipped [true/false]",
+          "type": "boolean"
         },
         "tags": {
           "description": "Add tags attached to this object",

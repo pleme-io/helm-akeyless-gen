@@ -36,7 +36,7 @@ config:
   password_length: ''
   producer_encryption_key_name: ''
   secure_access_delay: 0
-  skip_dry_run: ''
+  skip_dry_run: false
   ssl: false
   tags: []
   target_name: ''

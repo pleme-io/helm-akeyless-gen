@@ -41,7 +41,7 @@ config:
   region: ''
   secure_access_delay: 0
   session_tags: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   transitive_tag_keys: ''

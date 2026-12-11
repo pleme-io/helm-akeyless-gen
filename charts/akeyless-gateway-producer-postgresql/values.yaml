@@ -35,7 +35,7 @@ config:
   producer_encryption_key: ''
   revocation_statement: ''
   secure_access_delay: 0
-  skip_dry_run: ''
+  skip_dry_run: false
   ssl: false
   tags: []
   target_name: ''

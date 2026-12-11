@@ -30,7 +30,7 @@ config:
   item_custom_fields: {}
   name: ''
   output_rule: []
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   token_permissions: []

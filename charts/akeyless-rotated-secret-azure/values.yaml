@@ -48,7 +48,7 @@ config:
   rotation_hour: 0
   rotation_interval: ''
   rotator_type: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   storage_account_key_name: ''
   tags: []
   target_name: ''

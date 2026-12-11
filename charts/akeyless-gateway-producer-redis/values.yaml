@@ -30,7 +30,7 @@ config:
   password_length: ''
   port: ''
   producer_encryption_key_name: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   ssl: false
   ssl_certificate: ''
   tags: []

@@ -41,7 +41,7 @@ config:
   rotation_event_in: []
   rotation_hour: 0
   rotation_interval: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target: []
   target_name: ''

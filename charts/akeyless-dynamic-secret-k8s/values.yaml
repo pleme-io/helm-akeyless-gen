@@ -42,7 +42,7 @@ config:
   secure_access_cluster_endpoint: ''
   secure_access_dashboard_url: ''
   secure_access_delay: 0
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   use_gw_service_account: false

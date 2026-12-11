@@ -28,7 +28,7 @@ config:
   output_rule: []
   producer_encryption_key_name: ''
   project_id: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   tags: []
   target_name: ''
   user_ttl: ''

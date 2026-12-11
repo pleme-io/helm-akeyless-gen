@@ -42,7 +42,7 @@ config:
   rotation_hour: 0
   rotation_interval: ''
   rotator_type: ''
-  skip_dry_run: ''
+  skip_dry_run: false
   splunk_token: ''
   tags: []
   target_name: ''

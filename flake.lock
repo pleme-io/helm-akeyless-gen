@@ -9424,11 +9424,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1798507093,
-        "narHash": "sha256-6L7/NJYdlf8ANsAQInvD9wYiT5sNXEeFPeGOCh3btsk=",
+        "lastModified": 1798705237,
+        "narHash": "sha256-ru/N/FHtRAYI2zSSbAZA5X36lRxpQNAUh7GK9oUUS8c=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "05a7d335f5ffe460ae1053b405fc956d609a24de",
+        "rev": "7c7b98f92c82b7d9a7c5fc08e5c268e3f674a3f9",
         "type": "github"
       },
       "original": {
